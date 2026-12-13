@@ -1,18 +1,18 @@
-# Path Traversal 
+# Path Traversal | PortSwigger Web Security Academy Lab
 
 ## 1. Overview
 
 **Vulnerability**: Path Traversal (Directory Traversal)
 
-**Platform**: portSwigger Web Security Academy
+**Platform**: PortSwigger Web Security Academy
 
 **Category**: File Path Manipulation
 
 **OWASP Category**: A01 - Broken Access Control
 
-**Difficulty**: Medium
+**Difficulty**: `Medium`
 
-**Lab Status**: Solved
+**Lab Status**: `Solved`
 
 ***Objective***
 
@@ -26,12 +26,11 @@
 
 **Target**: 
 
-**Testing Tool**:
+**Testing Tool**: `Burp Suite` `ffuf` 
 
-**Browser**:
+**Browser**: `Firefox`
 
-**Testing Invironment**:
-
+**Testing Invironment**: `Kali Linux` `Virtual Box`
 
 ## 4. Reconnaissance & Initial Analysis
 
@@ -51,13 +50,13 @@
 
 ### 6.1 Testing Directory Traversal
 
-***Test Payload***Observatio
+***Test Payload***
 
 ***Modified Request***:
 
 ### 6.2 Response Analysis
 
-***Observatio***n:
+***Observation***:
 
 ### 6.3 Lab Completion
 
@@ -75,8 +74,8 @@
 
 ***Author***: Faijan Ansari
 
-***GitHub***: 
+***GitHub***: https://github.com/thc-faijan
 
-***LinkedIn***: 
+***LinkedIn***: http://www.linkedin.com/in/thc-faijan
 
 ***Disclaimer***: 
