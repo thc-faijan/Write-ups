@@ -7,19 +7,26 @@
 ## 1. Executive Summary
 
 **Platform:** TryHackMe
+
 **Lab Name:** Mr Robot CTF
+
 **Difficulty:** Medium
+
 **Category:** Web, WordPress Linux, PrivilegeEscalation
+
 **Date:** 14-12-2026
+
 **Status:** Completed
 
 ### Overview
 [Briefly explain the lab, its objectives, and the security concepts investigated.]
 
 ### Key Skills Demonstrated
-- [Skill 1]
-- [Skill 2]
-- [Skill 3]
+- Recon
+- Enumeration
+- Content Discovery
+- Brute Forcing
+- Privilege Escaletion
 
 ---
 
