@@ -200,18 +200,13 @@ PORT    STATE SERVICE
 
 ---
 
-## 8. References & Further Reading
+## 8. Resources used to solve this Challange
 
-- [Official documentation]
-- [OWASP resource]
-- [CWE / CVE reference]
-- [Relevant technical documentation]
-
-- https://tryhackme.com/room/mrrobot
-- https://github.com/pentestmonkey/php-reverse-shell/blob/master/php-reverse-shell.php
-- https://crackstation.net/
-- https://gtfobins.org/gtfobins/nmap/#shell
-- https://gchq.github.io/CyberChef/
+- [Mr Robot CTF Room](https://tryhackme.com/room/mrrobot)
+- [PHP Payload](https://github.com/pentestmonkey/php-reverse-shell/blob/master/php-reverse-shell.php)
+- [Crack Station](https://crackstation.net/)
+- [GTFOBins Nmap Script](https://gtfobins.org/gtfobins/nmap/#shell)
+- [CyberChef](https://gchq.github.io/CyberChef/)
 
 
 ---
