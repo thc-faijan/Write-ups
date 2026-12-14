@@ -1,6 +1,6 @@
 # Mr Robot CTF | TryHackMe - Technical Security Assessment
 
-> A technical writeup documenting the methodology, security analysis, exploitation process, findings, and remediation of an authorized cybersecurity lab.
+> Mr. Robot CTF is a Capture The Flag room on TryHackMe inspired by the TV series Mr. Robot. The Challange simulates a full end-to-end penetration test where our goal is to gain root access on a vulnerable Linux machine and capture three hidden keys.
 
 ---
 
@@ -12,14 +12,14 @@
 
 **Difficulty:** Medium
 
-**Category:** Web, WordPress Linux, PrivilegeEscalation
+**Category:** Web, WordPress, Linux, Privilege Escalation
 
 **Date:** 14-12-2026
 
 **Status:** Completed
 
 ### Overview
-[Briefly explain the lab, its objectives, and the security concepts investigated.]
+In this Lab our main focus is to recon and gather as much data we can get. then try to exploit and find all the Flags/Keys.
 
 ### Key Skills Demonstrated
 - Recon
@@ -34,7 +34,7 @@
 
 ### Scope
 - Target: After pressing Start you will get An target IP
-- Environment: [Lab environment]
+- Environment: Kali Linux inside VirtualBox,  
 - Testing scope: [Permitted systems and functionality]
 
 ### Tools & Technologies
@@ -52,31 +52,51 @@
 
 ### 3.1 Reconnaissance
 
-**Objective:** Identify the target's exposed attack surface.
+**Objective:** Identify the target's exposed attack surface, Identify open ports, services and versions.
 
-**Commands:**
+**Commands:** 
 
-nmap <target>
+```bash
+nmap -sC -sV -O -oN Nmap-Scan.txt <Target_IP>
+```
+**Command Breakdown:**
+- -sC : Default Script Scan to detect vulnerabilities
+- -sV : Service and Version Detection
+- -O  : Overating system Detection
+- -oN : Save output as .TXT file
 
 **Observations:**
 
+```bash
 PORT    STATE SERVICE
 22/tcp  open  ssh
 80/tcp  open  http
 443/tcp open  https
+```
 
 **Analysis:**
-[Why are these findings relevant?]
+We got 3 Ports open. here we can see the port 80 is open that means this port serves http website
 
 **Evidence:**
-[Screenshot or output]
+```bash
+PORT    STATE SERVICE
+22/tcp  open  ssh
+80/tcp  open  http
+443/tcp open  https
+```
 
 ### 3.2 Enumeration
 
-**Objective:** Gather detailed information about exposed services, applications, endpoints, and technologies.
+**Objective:** Now let's try to Gather more information about exposed services, applications, endpoints, and technologies by using `ffuf` , This is a fuzzing and directory enumeration tool.
 
 **Process:**
-[Explain enumeration steps]
+So we will manually check the website and try some hidden endpoints  like /robots /sitemap.xml and so on, then we will automate this using `ffuf`. 
+
+**Command**:
+
+```bash
+ffuf -w /usr/share/wordlists/seclists/Discovery/Web-Content/raft-medium-directories.txt:FUZZ -u http://<Target_IP>/FUZZ -c 
+```
 
 **Findings:**
 - Open ports: 22,80,443
@@ -179,9 +199,9 @@ PORT    STATE SERVICE
 
 ## 6. Recommendations & Security Best Practices
 
-1. [Recommendation 1]
-2. [Recommendation 2]
-3. [Recommendation 3]
+1. Never store hidden directory or files in `/robots` endpoint
+2. Use Strong Username and password to login in WordPress
+3. Always look for the task and and tools running in the background 
 
 ---
 
@@ -233,7 +253,11 @@ This document is intended for educational and professional portfolio purposes. T
 ---
 
 **Author:** Faijan Ansari
+
 **GitHub:** https://github.com/thc-faijan
+
 **LinkedIn:** https://www.limkedin.com/in/thc-faijan 
+
 **TryHackMe:** https://tryhackme.com/p/ThcFaijan
+
 **Writeup Type:** Technical Security Assessment
