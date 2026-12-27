@@ -24,7 +24,7 @@ A complete walkthrough of the **Mr. Robot** machine on TryHackMe. This writeup d
 - [Flags](#flags)
 - [Lessons Learned](#lessons-learned)
 - [Tools Used](#tools-used)
-- [References](#Resources-used-to-solve-this-Challange-/-References)
+- [References](#Resources-used-to-solve-this-Challange-and-References)
 
 ---
 
@@ -361,7 +361,7 @@ Key 3 : 04787ddef27c3dee1ee161b21670b4e4
 
 ***
 
-## Resources used to solve this Challange / References
+## Resources used to solve this Challange and References
 
 - [Mr Robot CTF Room](https://tryhackme.com/room/mrrobot)
 - [PHP Payload](https://github.com/pentestmonkey/php-reverse-shell/blob/master/php-reverse-shell.php)
