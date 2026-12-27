@@ -24,7 +24,7 @@ A complete walkthrough of the **Mr. Robot** machine on TryHackMe. This writeup d
 - [Flags](#flags)
 - [Lessons Learned](#lessons-learned)
 - [Tools Used](#tools-used)
-- [References](#references)
+- [References](#Resources-used-to-solve-this-Challange-/-References)
 
 ---
 
@@ -92,7 +92,7 @@ PORT    STATE SERVICE
 ### 2.1 Directory Enumeration using `ffuf`
 
 ```bash
-ffuf -w /usr/share/wordlists/seclists/Discovery/Web-Content/raft-medium-directories.txt:FUZZ -u http://<Target_IP/FUZZ -t 200 -c
+ffuf -w /usr/share/wordlists/seclists/Discovery/Web-Content/raft-medium-directories.txt:FUZZ -u http://<Target_IP>/FUZZ -t 200 -c -mc 200
 ```
 
 ```bash
@@ -115,7 +115,7 @@ key-1-of-3.txt
 * `key-1-of-3.txt` is the first key of the challenge.
 * `fsocity.dic` is a password dictionary, maybe contains useful credentilas.
 
-Let's Download 1st key & dictionary file using in our Machine **`wget`**:
+Let's Download 1st key & dictionary file in our Machine using **`wget`**:
 
 ```bash
 wget "http://Tar/key-1-of-3.txt"
@@ -361,7 +361,7 @@ Key 3 : 04787ddef27c3dee1ee161b21670b4e4
 
 ***
 
-## 8. Resources used to solve this Challange / References
+## Resources used to solve this Challange / References
 
 - [Mr Robot CTF Room](https://tryhackme.com/room/mrrobot)
 - [PHP Payload](https://github.com/pentestmonkey/php-reverse-shell/blob/master/php-reverse-shell.php)
