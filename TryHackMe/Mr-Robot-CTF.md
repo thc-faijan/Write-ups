@@ -92,7 +92,7 @@ PORT    STATE SERVICE
 ### 2.1 Directory Enumeration using `ffuf`
 
 ```bash
-ffuf -w /usr/share/wordlists/seclists/Discovery/Web-Content/raft-medium-directories.txt:FUZZ -u http://<target>/FUZZ -t 200 -c
+ffuf -w /usr/share/wordlists/seclists/Discovery/Web-Content/raft-medium-directories.txt:FUZZ -u http://<Target_IP/FUZZ -t 200 -c
 ```
 
 ```bash
@@ -116,7 +116,6 @@ key-1-of-3.txt
 * `fsocity.dic` is a password dictionary, maybe contains useful credentilas.
 
 Let's Download 1st key & dictionary file using in our Machine **`wget`**:
-## wget
 
 ```bash
 wget "http://Tar/key-1-of-3.txt"
