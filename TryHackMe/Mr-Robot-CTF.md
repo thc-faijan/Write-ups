@@ -356,8 +356,8 @@ Key 3 : 04787ddef27c3dee1ee161b21670b4e4
 | Netcat      | Reverse shell listener                               |
 | Python3     | Shell upgrade to a fully interactive TTY             |
 | CrackStation| Online lookup for the MD5 hash                       |
-| hashcat     |                                                      |
-| wget        |                                                      |
+| hashcat     | To Crack Hashes offline                                                     |
+| wget        | Online content downloader linux Tool                                                     |
 
 ***
 
